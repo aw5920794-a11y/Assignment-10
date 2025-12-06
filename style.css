@@ -1,0 +1,73 @@
+.banner{
+    width: 1500px;
+    height: 500px;
+    background-image: url(OIP.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+    padding-top: 10px;
+    background-color: #765437;
+}
+.box{
+    width: 100px;
+    height: 100px;
+
+}
+.box{
+    background-color: cornflowerblue;
+    width: 100px;
+    height: 100px;
+    display: inline-table;
+
+}
+.heaxgon{
+    background-color: #334213;
+    width: 100px;
+    height: 100px;
+    display: inline-table;
+
+}
+.shortHEX{
+    background-color: #876;
+    width: 100px;
+    height: 100px;
+    display: inline-table;
+}
+.RGB{
+    background-color: rgb(red, green, blue);
+    width: 100px;
+    height: 100px;
+    display: inline-table;
+}
+
+
+.HSL{
+    background-color: hsl(hue, saturation, lightness);
+    width: 100px;
+    height: 100px;
+    display: inline-table;
+}
+.card {
+    margin: auto;
+    border: 2px solid rgba(0, 0, 0, 1.1);
+    width: 350px;
+    height: 400px;
+    text-align: center;
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 53%, rgba(42, 123, 155, 1) 18%, rgba(237, 221, 83, 1) 34%, rgba(87, 199, 133, 1) 79%);
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+color: hsl(181 100% 20.7%);
+}
+
+.card img {
+    padding-top: 8px;
+    border-radius: 10px;
+}
+.card button{
+    background: radial-gradient(circle,rgba(44, 176, 163, 1) 19%, rgba(42, 123, 155, 1) 61%, rgba(237, 221, 83, 1) 34%, rgba(87, 199, 133, 1) 79%);
+}
