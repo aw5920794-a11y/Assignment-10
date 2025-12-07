@@ -1,15 +1,22 @@
+body{
+    background-color: rgb(76, 72, 68);
+}
+
+
 .banner{
     width: 1500px;
     height: 500px;
-    background-image: url(OIP.webp);
+    background-image: url(download.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-}
-h1{
+    display: flex;
+    justify-content: center;
     text-align: center;
-    padding-top: 10px;
-    background-color: #765437;
+}
+.boxes{
+    margin: 50px;
+    text-align: center;
 }
 .box{
     width: 100px;
@@ -37,7 +44,7 @@ h1{
     display: inline-table;
 }
 .RGB{
-    background-color: rgb(red, green, blue);
+    background-color: rgb(rgb(208, 115, 115), rgb(74, 115, 74), blue);
     width: 100px;
     height: 100px;
     display: inline-table;
